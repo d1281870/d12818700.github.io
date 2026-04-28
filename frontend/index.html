@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>靜態五子棋</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header glass">
+      <h1>靜態五子棋</h1>
+      <div class="controls">
+        <button id="resetBtn" class="btn secondary">重新開始</button>
+        <label>棋盤大小
+          <select id="sizeSelect">
+            <option value="15" selected>15 x 15</option>
+            <option value="13">13 x 13</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <section class="board-wrap glass">
+      <div id="board" class="board"></div>
+    </section>
+
+    <footer class="app-footer">
+      <p>簡約・玻璃擬態風格 | 練習上傳 GitHub</p>
+    </footer>
+  </main>
+
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

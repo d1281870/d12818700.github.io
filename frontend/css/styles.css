@@ -1,0 +1,37 @@
+:root{
+  --bg: #F6F5F7;
+  --primary: #FF7A59;
+  --secondary: #FFD580;
+  --glass-bg: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.12);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,#fff 0%, #F6F5F7 100%);
+  color:#222;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.app{width:100%;max-width:980px}
+.glass{background:var(--glass-bg);border:1px solid var(--glass-border);backdrop-filter: blur(8px);border-radius:12px;padding:12px}
+.app-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.app-header h1{margin:0;font-size:1.4rem;color:var(--primary)}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{padding:8px 12px;border-radius:8px;border:none;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn.secondary{background:transparent;color:var(--primary);border:1px solid rgba(0,0,0,0.06)}
+.board-wrap{padding:18px}
+.board{display:grid;gap:2px;background:linear-gradient(180deg,#eae7ea,#f9f8f9);padding:8px;border-radius:8px}
+.cell{width:36px;height:36px;background:transparent;border-radius:4px;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;transition:background .08s}
+.cell:hover{background:rgba(0,0,0,0.03)}
+.stone{width:30px;height:30px;border-radius:50%;box-shadow: 0 2px 4px rgba(0,0,0,0.12);transform:scale(0);transition:transform .12s ease}
+.stone.black{background:linear-gradient(180deg,#111,#333)}
+.stone.white{background:linear-gradient(180deg,#fff,#eaeaea);border:1px solid rgba(0,0,0,0.06)}
+.stone.show{transform:scale(1)}
+.app-footer{margin-top:12px;text-align:center;color:#666;font-size:.9rem}
+@media (max-width:600px){.cell{width:28px;height:28px}.stone{width:24px;height:24px}}
